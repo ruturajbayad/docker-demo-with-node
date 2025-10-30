@@ -1,0 +1,16 @@
+version: "3.4" # version of the compose
+
+service:
+  postgres:
+    image: postgres #take image from the hub.docker.com
+    ports:
+      - 5432:5432
+    environment:
+      POSTGRES_USER: myuser
+      POSTGRES_PASSWORD: mypassword
+      POSTGRES_DB: mydb
+
+  node:
+    image: node #take image from the hub.docker.com
+    posrts:
+      - 3000:3000
